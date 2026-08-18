@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Estate | Properties</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- controls by js -->
+    <div id="navbar"></div>
+
+    <main class="properties-section">
+
+        <div class="container py-5">
+
+            <!-- Back + Breadcrumb -->
+            <div class="details-top">
+
+                <a href="index.html" class="back-link">
+                    ← Back to Home
+                </a>
+
+                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <span>/</span>
+
+                    <span>
+                        Properties
+                    </span>
+
+                </nav>
+
+            </div>
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="section-label">
+                        Explore
+                    </span>
+
+                    <h1>
+                        All Properties
+                    </h1>
+
+                    <p>
+                        Explore all available properties and find your perfect home.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <form class="search-form w-100">
+
+                <div class="search-box">
+
+                    <div class="search-input-wrapper">
+
+                        <span class="search-icon">
+                            <i class="bi bi-search"></i>
+                        </span>
+
+                        <input id="searchInput" type="text" class="search-input"
+                            placeholder="Search by property name or location...">
+
+                    </div>
+
+
+                    <select id="propertyType" class="property-select">
+
+                        <option value="all">
+                            All Properties
+                        </option>
+
+                        <option value="Apartment">
+                            Apartments
+                        </option>
+
+                        <option value="Villa">
+                            Villas
+                        </option>
+
+                        <option value="House">
+                            Houses
+                        </option>
+
+                        <option value="Duplex">
+                            Duplexes
+                        </option>
+
+                    </select>
+
+
+                    <select id="priceRange" class="property-select">
+
+                        <option value="all">
+                            Any Price
+                        </option>
+
+                        <option value="0-250000">
+                            Under $250k
+                        </option>
+
+                        <option value="250000-400000">
+                            $250k-$400k
+                        </option>
+
+                        <option value="400000-550000">
+                            $400k-$550k
+                        </option>
+
+                        <option value="550000+">
+                            $550k+
+                        </option>
+
+                    </select>
+
+
+                    <button id="resetFilters" class="reset-btn" type="button">
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- Properties -->
+
+            <div id="properties" class="row g-4 mt-4">
+
+                <div id="loader" class="col-12 text-center py-5">
+
+                    <div class="spinner-border" role="status">
+
+                        <span class="visually-hidden">
+                            Loading...
+                        </span>
+
+                    </div>
+
+                    <p class="mt-3">
+                        Loading Properties...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- controls by js (apperance,data) -->
+
+            <template id="property-template">
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <article class="property-card">
+
+                        <div class="property-image-wrapper">
+
+                            <img src="" alt="" class="property-image">
+
+                            <span class="property-badge">
+                                For Sale
+                            </span>
+
+                            <button class="favorite-btn" type="button" aria-label="Add To Favorites">
+
+                                ♡
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="property-content">
+
+                            <div class="property-type"></div>
+
+                            <h3 class="property-title"></h3>
+
+                            <p class="property-location"></p>
+
+
+                            <div class="property-features">
+
+                                <span class="property-bedrooms"></span>
+
+                                <span class="property-bathrooms"></span>
+
+                                <span class="property-area"></span>
+
+                            </div>
+
+
+                            <div class="property-footer">
+
+                                <div>
+
+                                    <span class="price-label">
+                                        Starting from
+                                    </span>
+
+                                    <strong class="property-price"></strong>
+
+                                </div>
+
+
+                                <a href="#" class="details-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </template>
+
+        </div>
+
+    </main>
+
+    <!-- controls by js -->
+    <div id="footer"></div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Main JS -->
+
+    <script type="module" src="./js/component.js"></script>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+
+</html>

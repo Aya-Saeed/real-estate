@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Estate | Property Details</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- controls by js -->
+
+    <div id="navbar"></div>
+
+    <main class="property-details">
+
+        <div class="container py-5">
+
+            <!-- Back + Breadcrumb -->
+            <div class="details-top">
+
+                <a href="properties.html" class="back-link">
+                    ← Back to Properties
+                </a>
+
+                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <span>/</span>
+
+                    <a href="properties.html">
+                        Properties
+                    </a>
+
+                    <span>/</span>
+
+                    <span>
+                        Property Details
+                    </span>
+
+                </nav>
+
+            </div>
+
+            <!-- Main Property -->
+            <div id="propertyDetails">
+
+                <div class="details-card">
+
+                    <div class="details-image-wrapper">
+
+                        <img class="details-image" src="" alt="">
+
+                    </div>
+
+                    <div class="details-content">
+
+                        <span class="property-type"></span>
+
+                        <h1 class="details-title"></h1>
+
+                        <p class="property-location"></p>
+
+                        <strong class="details-price"></strong>
+
+                        <div class="property-features">
+
+                            <span class="property-bedrooms"></span>
+
+                            <span class="property-bathrooms"></span>
+
+                            <span class="property-area"></span>
+
+                        </div>
+
+                        <button class="details-favorite" type="button">
+                            ♡ Add to Favorites
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Similar Properties -->
+            <section class="similar-properties">
+
+                <div class="section-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            Discover More
+                        </span>
+
+                        <h2>
+                            You May Also Like
+                        </h2>
+
+                        <p>
+                            More properties you might be interested in.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div id="similarProperties" class="row g-4">
+                </div>
+
+            </section>
+
+            <!-- Property Card Template -->
+            <template id="property-template">
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <article class="property-card">
+
+                        <div class="property-image-wrapper">
+
+                            <img src="" alt="" class="property-image">
+
+                            <span class="property-badge">
+                                For Sale
+                            </span>
+
+                            <button class="favorite-btn" type="button" aria-label="Add To Favorites">
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="property-content">
+
+                            <div class="property-type"></div>
+
+                            <h3 class="property-title"></h3>
+
+                            <p class="property-location"></p>
+
+
+                            <div class="property-features">
+
+                                <span class="property-bedrooms"></span>
+
+                                <span class="property-bathrooms"></span>
+
+                                <span class="property-area"></span>
+
+                            </div>
+
+                            <div class="property-footer">
+
+                                <div>
+
+                                    <span class="price-label">
+                                        Starting from
+                                    </span>
+
+                                    <strong class="property-price"></strong>
+
+                                </div>
+
+
+                                <a href="#" class="details-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </template>
+
+        </div>
+
+    </main>
+
+    <!-- controls by js -->
+    <div id="footer"></div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- Custom JS -->
+    <script type="module" src="./js/component.js"></script>
+    <script type="module" src="./js/details.js"></script>
+
+
+</body>
+
+</html>
